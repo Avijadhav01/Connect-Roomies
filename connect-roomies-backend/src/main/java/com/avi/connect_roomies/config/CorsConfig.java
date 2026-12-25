@@ -18,8 +18,8 @@ public class CorsConfig {
 
                 registry.addMapping("/**")
                         .allowedOrigins(
-                                "http://localhost:5173"
-                                ,"https://connect-roomie-frontend.vercel.app/"
+                                "http://localhost:5173/"
+                                ,"https://connect-roomies-frontend.onrender.com/"
                         )
                         .allowedMethods("*")
                         .allowedHeaders("*")
