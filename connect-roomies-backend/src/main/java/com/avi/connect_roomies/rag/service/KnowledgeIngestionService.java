@@ -17,18 +17,18 @@ public class KnowledgeIngestionService {
     private final PdfKnowledgeLoader pdfKnowledgeLoader;
     private final DocumentCleaner documentCleaner;
     private final DocumentChunker documentChunker;
-    private final QdrantStorageService qdrantStorageService;
+    private final PineconeStorageService pineconeStorageService;
 
     public KnowledgeIngestionService(
             PdfKnowledgeLoader pdfKnowledgeLoader,
             DocumentCleaner documentCleaner,
             DocumentChunker documentChunker,
-            QdrantStorageService qdrantStorageService) {
+            PineconeStorageService pineconeStorageService) {
 
         this.pdfKnowledgeLoader = pdfKnowledgeLoader;
         this.documentCleaner = documentCleaner;
         this.documentChunker = documentChunker;
-        this.qdrantStorageService = qdrantStorageService;
+        this.pineconeStorageService = pineconeStorageService;
     }
 
     public List<Document> ingestPdf(
@@ -50,7 +50,7 @@ public class KnowledgeIngestionService {
 //        System.out.println("Total chunks created: " + chunks.size());
 
         // STEP 4: Store chunks in Qdrant
-        qdrantStorageService.storeDocuments(chunks);
+        pineconeStorageService.storeDocuments(chunks);
 
 //        System.out.println("Knowledge successfully stored in Qdrant.");
 

@@ -17,7 +17,7 @@ public class RetrievalService {
     }
 
     /**
-     * Retrieves the most relevant documents from Qdrant.
+     * Retrieves the most relevant documents from Pinecone.
      *
      * @param query user's question
      * @param topK number of relevant documents to retrieve

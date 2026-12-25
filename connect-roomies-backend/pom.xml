@@ -176,12 +176,12 @@
 		</dependency>
 
 		<!-- ==================== -->
-		<!-- Spring AI - Qdrant -->
+		<!-- Spring AI - Pinecone -->
 		<!-- ==================== -->
 
 		<dependency>
 			<groupId>org.springframework.ai</groupId>
-			<artifactId>spring-ai-starter-vector-store-qdrant</artifactId>
+			<artifactId>spring-ai-starter-vector-store-pinecone</artifactId>
 		</dependency>
 
 		<dependency>

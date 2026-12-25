@@ -14,8 +14,8 @@ public class DocumentChunker {
     public DocumentChunker() {
 
         this.textSplitter = TokenTextSplitter.builder()
-                .withChunkSize(800)
-                .withMinChunkSizeChars(350)
+                .withChunkSize(500)
+                .withMinChunkSizeChars(200)
                 .withMinChunkLengthToEmbed(5)
                 .withMaxNumChunks(10000)
                 .withKeepSeparator(true)
