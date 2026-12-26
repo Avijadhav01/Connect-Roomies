@@ -10,9 +10,9 @@ Built using **Java, Spring Boot, React, and MySQL**, the application combines se
 
 ## 🌐 Live Application
 
-- **Frontend:** [Connect Roomies](https://connect-roomie-frontend.vercel.app/)
-- **Backend API:** [Spring Boot Backend](https://connect-roomies-backend-1.onrender.com)
-- **Frontend Repository:** [GitHub Repository](https://github.com/Avijadhav01/connect-roomie-frontend)
+- **Frontend:** [Connect Roomies](https://connect-roomies-frontend.onrender.com)
+- **Backend API:** [Spring Boot Backend](https://connect-roomies-backend-q7zf.onrender.com)
+- **Project Repository:** [GitHub Repository](https://github.com/Avijadhav01/Connect-Roomies)
 
 ---
 
